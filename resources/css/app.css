@@ -1,0 +1,18 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+@import 'flowbite';
+
+
+/* resources/css/filament.css */
+.custom-button {
+    padding: 0.5rem 1rem;
+    border-radius: 0.375rem;
+    background-color: #3b82f6;
+    color: white;
+    transition: background-color 0.2s;
+}
+
+.custom-button:hover {
+    background-color: #2563eb;
+}
