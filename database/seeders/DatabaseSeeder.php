@@ -14,7 +14,7 @@ class DatabaseSeeder extends Seeder
      */
     public function run(): void
     {
-        User::factory()->create([
+        User::create([
             'name' => 'Admin',
             'email' => 'Admin@admin.com',
             'password' => bcrypt('Admin123'),
@@ -28,7 +28,7 @@ class DatabaseSeeder extends Seeder
         $this->call(VillageSeeder::class);
         $this->call(CategorySeeder::class);
         $this->call(ProductSeeder::class);
-        Customer::factory(5)->create();
-        Supplier::factory(5)->create();
+        // Customer::factory(5)->create();
+        // Supplier::factory(5)->create();
     }
 }
